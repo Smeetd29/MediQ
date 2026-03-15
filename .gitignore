@@ -1,0 +1,15 @@
+
+# Virtual environment
+venv/
+.env
+
+# Node
+node_modules/
+
+# React Native
+android/.gradle
+android/app/build
+ios/build
+
+# Misc
+.DS_Store

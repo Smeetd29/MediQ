@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "expo-blur": "~15.0.8",
+    "expo-linear-gradient": "^15.0.8",
+    "lucide-react-native": "^0.575.0",
+    "react-native-reanimated": "^4.2.2",
+    "react-native-svg": "^15.15.3"
+  }
+}
